@@ -260,12 +260,23 @@
   .link-card:nth-child(8)  { animation-delay: 0.50s; }
   .link-card:nth-child(9)  { animation-delay: 0.55s; }
   .link-card:nth-child(10) { animation-delay: 0.60s; }
+  .link-card:nth-child(11) { animation-delay: 0.65s; }
 
   .link-emoji {
     font-size: 26px;
     flex-shrink: 0;
     width: 40px;
     text-align: center;
+  }
+
+  .link-thumb {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    background: #1a1a1a;
   }
 
   .link-info { flex: 1; min-width: 0; }
@@ -509,8 +520,17 @@
 
   <div class="links-grid">
 
+    <a class="link-card" href="https://www.mercadolivre.com.br/topo-de-bolo-replica-da-foto-em-impressao-3d--monocolor/up/MLBU4048850020" target="_blank">
+      <img class="link-thumb" src="foto0.jpg" alt="Topo de Bolo">
+      <div class="link-info">
+        <div class="link-title">Topo de Bolo Réplica da Foto — Monocolor</div>
+        <div class="link-sub"><span class="ml-badge">ML</span> Impressão 3D</div>
+      </div>
+      <span class="link-arrow">›</span>
+    </a>
+
     <a class="link-card" href="https://www.mercadolivre.com.br/cabide-organizador-para-5-cintos-ou-gravatas-em-impressao-3d/up/MLBU4051312164" target="_blank">
-      <span class="link-emoji">👔</span>
+      <img class="link-thumb" src="foto1.jpg" alt="Cabide Organizador">
       <div class="link-info">
         <div class="link-title">Cabide Organizador — Cintos/Gravatas</div>
         <div class="link-sub"><span class="ml-badge">ML</span> Impressão 3D</div>
@@ -519,7 +539,7 @@
     </a>
 
     <a class="link-card" href="https://www.mercadolivre.com.br/caixa-para-silica-gel-impressa-3d-165x65x35cm--organiza/up/MLBU4051619860" target="_blank">
-      <span class="link-emoji">📦</span>
+      <img class="link-thumb" src="foto2.jpg" alt="Caixa Sílica Gel">
       <div class="link-info">
         <div class="link-title">Caixa para Sílica Gel 16,5×6,5×3,5cm</div>
         <div class="link-sub"><span class="ml-badge">ML</span> Impressão 3D</div>
@@ -528,7 +548,7 @@
     </a>
 
     <a class="link-card" href="https://www.mercadolivre.com.br/placa-pix-personalizada-com-qr-code-funcional-e-logomarca/up/MLBU4051509814" target="_blank">
-      <span class="link-emoji">💳</span>
+      <img class="link-thumb" src="foto3.jpg" alt="Placa PIX">
       <div class="link-info">
         <div class="link-title">Placa PIX Personalizada com QR Code</div>
         <div class="link-sub"><span class="ml-badge">ML</span> Com Logomarca</div>
@@ -537,7 +557,7 @@
     </a>
 
     <a class="link-card" href="https://www.mercadolivre.com.br/busto-3d-personalizado-por-foto--estatua-realista-exclusiva/up/MLBU4037525413" target="_blank">
-      <span class="link-emoji">🧑‍🎨</span>
+      <img class="link-thumb" src="foto4.jpg" alt="Busto 3D">
       <div class="link-info">
         <div class="link-title">Busto 3D Personalizado por Foto</div>
         <div class="link-sub"><span class="ml-badge">ML</span> Estátua Realista Exclusiva</div>
@@ -546,7 +566,7 @@
     </a>
 
     <a class="link-card" href="https://www.mercadolivre.com.br/modelos-anatomicos-humanos-em-impressao-3d-10cm--diversos/up/MLBU4039650213" target="_blank">
-      <span class="link-emoji">🫀</span>
+      <img class="link-thumb" src="foto5.jpg" alt="Modelos Anatômicos">
       <div class="link-info">
         <div class="link-title">Modelos Anatômicos Humanos 10cm</div>
         <div class="link-sub"><span class="ml-badge">ML</span> Impressão 3D • Diversos</div>
@@ -555,7 +575,7 @@
     </a>
 
     <a class="link-card" href="https://www.mercadolivre.com.br/kit-2-suportes-adesivo-para-barbeadores-oneblade-gillete/up/MLBU4035193545" target="_blank">
-      <span class="link-emoji">🪒</span>
+      <img class="link-thumb" src="foto6.jpg" alt="Suportes Barbeadores">
       <div class="link-info">
         <div class="link-title">Kit 2 Suportes para Barbeadores</div>
         <div class="link-sub"><span class="ml-badge">ML</span> OneBlade / Gillette</div>
@@ -564,7 +584,7 @@
     </a>
 
     <a class="link-card" href="https://www.mercadolivre.com.br/kit-brasil-2026--suporte--5-chaveiros-com-nomenumero/up/MLBU4049073578" target="_blank">
-      <span class="link-emoji">🇧🇷</span>
+      <img class="link-thumb" src="foto7.jpg" alt="Kit Brasil Nome">
       <div class="link-info">
         <div class="link-title">Kit Brasil 2026 — Suporte + 5 Chaveiros</div>
         <div class="link-sub"><span class="ml-badge">ML</span> Com Nome/Número</div>
@@ -573,7 +593,7 @@
     </a>
 
     <a class="link-card" href="https://www.mercadolivre.com.br/organizador-de-parede-para-ferramentas-em-impressao-3d-/up/MLBU4049300168" target="_blank">
-      <span class="link-emoji">🔧</span>
+      <img class="link-thumb" src="foto8.jpg" alt="Organizador Ferramentas">
       <div class="link-info">
         <div class="link-title">Organizador de Parede para Ferramentas</div>
         <div class="link-sub"><span class="ml-badge">ML</span> Impressão 3D</div>
@@ -581,20 +601,20 @@
       <span class="link-arrow">›</span>
     </a>
 
-    <a class="link-card" href="https://www.mercadolivre.com.br/kit-brasil-2026-suporte--5-chaveiros-selecao-brasileira/up/MLBU4035131075" target="_blank">
-      <span class="link-emoji">⚽</span>
+    <a class="link-card" href="https://www.mercadolivre.com.br/placa-comemorativa-personalizada-15x15cm-impressao-3d/up/MLBU4035261421" target="_blank">
+      <img class="link-thumb" src="foto9.jpg" alt="Placa Comemorativa">
       <div class="link-info">
-        <div class="link-title">Kit Brasil 2026 — Seleção Brasileira</div>
-        <div class="link-sub"><span class="ml-badge">ML</span> Suporte + 5 Chaveiros</div>
+        <div class="link-title">Placa Comemorativa Personalizada 15×15cm</div>
+        <div class="link-sub"><span class="ml-badge">ML</span> Impressão 3D</div>
       </div>
       <span class="link-arrow">›</span>
     </a>
 
-    <a class="link-card" href="https://www.mercadolivre.com.br/placa-comemorativa-personalizada-15x15cm-impressao-3d/up/MLBU4035261421" target="_blank">
-      <span class="link-emoji">🏆</span>
+    <a class="link-card" href="https://www.mercadolivre.com.br/kit-brasil-2026-suporte--5-chaveiros-selecao-brasileira/up/MLBU4035131075" target="_blank">
+      <img class="link-thumb" src="foto10.jpg" alt="Kit Brasil Seleção">
       <div class="link-info">
-        <div class="link-title">Placa Comemorativa Personalizada 15×15cm</div>
-        <div class="link-sub"><span class="ml-badge">ML</span> Impressão 3D</div>
+        <div class="link-title">Kit Brasil 2026 — Seleção Brasileira</div>
+        <div class="link-sub"><span class="ml-badge">ML</span> Suporte + 5 Chaveiros</div>
       </div>
       <span class="link-arrow">›</span>
     </a>
